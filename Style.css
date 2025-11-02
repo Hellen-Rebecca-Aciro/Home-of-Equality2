@@ -1,0 +1,241 @@
+*body{
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    text-align: center;
+    background-color: rgb(46, 189, 237);
+}
+body{
+    background-color: lightblue;
+    background-image: url("");
+}
+
+header{
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px 0 25px;
+    position: relative;
+}
+
+header .logo{
+    width: 55px;
+    height: 55px;
+    position: absolute;
+    left: 20px;
+    top: 15px;
+    border-radius: 050%;
+}
+
+header h1{
+    margin: 0;
+    font-size: 28px;
+}
+
+nav{
+    text-align: center;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: large;
+    font-weight: 500;
+    color: rgb(55, 233, 55);
+
+}
+
+nav a{
+    color: #fafafa;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 10px 12px;
+    font-weight: 500;
+}
+
+nav a.hover{
+    background-color: #9575cd;
+    border-radius: 6px;
+}
+
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.hero{
+    background-color: black;
+}
+
+.hero h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.equality{
+    max-width: 900px;
+    margin: 40px auto;
+    padding:0 20px;
+    text-align: center;
+}
+
+.equality img{
+    width: 80%;
+    margin-bottom: 20px;
+}
+.Gender{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto 50px;
+    gap: 20px;
+
+}
+.item{
+    text-align: center;
+}
+text1{
+    font-size: large;
+}
+
+.item img{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+.item p{
+    margin-top: 10px;
+    color: #333;
+    font-size: 16px;
+}
+.Gender div{
+    font-size: large;
+    width: 32%;
+
+}
+.Gender img{
+    width: 100%;
+    height: auto;
+
+}
+.Gender video{
+    width: 80%;
+    max-width: 600px;
+
+    margin-top: 20px;
+}
+
+.content.info{
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+
+}
+
+.content ul li{
+    margin-bottom: 10px;
+}
+.content{
+    color: white;
+    background-image: url("Media/phone-and-e-mail-icons-on-wooden-cubes-with-contact-us-text-on-blue-background-web-page.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.content h1{
+    color: black;
+}
+.content-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #f9f9f9;
+    padding: 50px 80px;
+    gap: 40px;
+}
+.video-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px aut0;
+}
+.awareness{
+    width: 70%;
+    max-width: 700px;
+    border-radius: 12px;
+    
+}
+
+
+.value{
+    text-align: center;
+    color: #fafafa;
+    padding: 50px 40px;
+    border-radius: 8px;
+    width: 85%;
+    font-size: larger;
+    color: rgb(25, 110, 25);
+}
+
+.value h2{
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.value p{
+    font-size: 16px;
+    margin-bottom: 20px;
+
+}
+.value btn{
+    background-color: #f8b400;
+    color: #fafafa;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 600;
+
+}
+.value-btn:hover{
+    background-color: #ffcc33;
+}
+.about-us{
+    background-color: black;
+}
+
+form{
+    max-width: 450px;
+    margin: 25px auto;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input, form textarea{
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button{
+    background-color: #5e35b1;
+    color: #fafafa;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #7e57c2;
+}
+
+footer{
+    background-color: #5e35b1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}

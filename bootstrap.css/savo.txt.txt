@@ -1,0 +1,2 @@
+Alter user 'root'@'localhost' identified by '12345';
+C:\Program Files\MySQL\MySQL Server 5.6\bin
